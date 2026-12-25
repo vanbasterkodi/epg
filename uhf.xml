@@ -33,6 +33,7 @@
     <display-name>VIP: TUDN</display-name>
     <icon src="https://logo.m3uassets.com/tudn.png" />
     <icon src="https://logo.m3uassets.com/tudnxtra1.png" />
+    <icon src="https://iptv-epg.org/images/QLBAAISHAFAQQ0zBEUjHQOeeCfTwxFaSHyLLPe0lN47R3bGaVFfcx0JC8sHjatIaCNOCzYoKhyTReyEBmwB5e5VShogXfh5AO4GPx5w" />
   </channel>
   <channel id="I168.105154.schedulesdirect.org">
     <display-name>Azteca Cinema</display-name>
@@ -389,30 +390,6 @@
     <display-name>NBC Sports NOW</display-name>
     <icon src="https://logo.iptveditor.com/nowsportsprime.png" />
   </channel>
-  <programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="AYMSports.mx">
-    <title lang="en">IWRG: Platicando con</title>
-    <sub-title lang="en">Spider Fly</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Talk Show</category>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="AYMSports.mx">
-    <title lang="en">Fútbol Mexicano Liga Expansión</title>
-    <sub-title lang="en">Leones Negros UdeG vs. Tepatitlán</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224130000 +0000" channel="AYMSports.mx">
-    <title lang="en">Boxeo</title>
-    <sub-title lang="en">Miguel Flores vs. Ismael Garnica</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Boxing</category>
-  </programme>
-  <programme start="20261224130000 +0000" stop="20261224160000 +0000" channel="AYMSports.mx">
-    <title lang="en">Liga Mexicana de Béisbol</title>
-    <sub-title lang="en">Torneo Rising Stars 2026: Leones de Yucatán vs. LMB Verde</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Baseball</category>
-  </programme>
   <programme start="20261224160000 +0000" stop="20261224180000 +0000" channel="AYMSports.mx">
     <title lang="en">Fútbol Mexicano Liga Expansión</title>
     <sub-title lang="en">Cancún vs. Club Jaiba Brava</sub-title>
@@ -426,19 +403,34 @@
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="AYMSports.mx">
-    <title>Baloncesto Mexicano LNBP : Fuerza Regia vs. Astros de Jalisco</title>
+    <title lang="en">Baloncesto Mexicano LNBP</title>
+    <sub-title lang="en">Fuerza Regia vs. Astros de Jalisco</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="AYMSports.mx">
-    <title>Fútbol Mexicano Liga Expansión : Resumen: Piratas FC vs. Atlético La Paz</title>
+    <title lang="en">Fútbol Mexicano Liga Expansión</title>
+    <sub-title lang="en">Resumen: Piratas FC vs. Atlético La Paz</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="AYMSports.mx">
-    <title>Fútbol Americano Universitario de México : Borregos CEM vs. Borregos Guadalajara</title>
+    <title lang="en">Fútbol Americano Universitario de México</title>
+    <sub-title lang="en">Borregos CEM vs. Borregos Guadalajara</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
   </programme>
   <programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="AYMSports.mx">
-    <title>Baloncesto : Minicopa LNBP Semifinal: Lobos de Puebla vs. El Calor de Cancún</title>
+    <title lang="en">Baloncesto</title>
+    <sub-title lang="en">Minicopa LNBP Semifinal: Lobos de Puebla vs. El Calor de Cancún</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20261225020000 +0000" stop="20261225050000 +0000" channel="AYMSports.mx">
-    <title>Liga Mexicana de Béisbol : Diablos Rojos del México vs. Acereros de Monclova</title>
+    <title lang="en">Liga Mexicana de Béisbol</title>
+    <sub-title lang="en">Diablos Rojos del México vs. Acereros de Monclova</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Baseball</category>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="AYMSports.mx">
     <title>Selección mexicana 2026</title>
@@ -581,50 +573,48 @@
     <category lang="en">Sports</category>
     <category lang="en">Talk Show</category>
   </programme>
-  <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="tudn.mx">
-    <title lang="es">Línea de cuatro</title>
-    <category lang="es">Soccer</category>
-    <category lang="es">Sports talk</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p9395095_b_v13_ac.jpg?w=200" />
-    <episode-num system="dd_seriesid">1939337738</episode-num>
-    <episode-num system="dd_progid">1670131269</episode-num>
-    <date>2012-08-13</date>
+  <programme start="20261228090000 +0000" stop="20261228104500 +0000" channel="AYMSports.mx">
+    <title lang="en">Fútbol Mexicano Liga Expansión</title>
+    <sub-title lang="en">Club Atlético Morelia vs. Atlético La Paz</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="tudn.mx">
-    <title lang="es">Contacto deportivo</title>
-    <category lang="es">news</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p11530834_b_v13_ae.jpg?w=200" />
-    <episode-num system="dd_seriesid">1168973487</episode-num>
-    <episode-num system="dd_progid">463108320</episode-num>
-    <date>2015-03-02</date>
+  <programme start="20261228104500 +0000" stop="20261228110000 +0000" channel="AYMSports.mx">
+    <title lang="en">Boxeo</title>
+    <sub-title lang="en">Julio César Chávez Jr. vs. Jeison Troncoso</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Boxing</category>
   </programme>
-  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="tudn.mx">
-    <title lang="es">Hazaña: El deporte vive - Once momentos impactantes</title>
-    <category lang="es">Biography</category>
-    <category lang="es">Sports talk</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p3032816_e_v9_aa.jpg?w=200" />
+  <programme start="20261228110000 +0000" stop="20261228113000 +0000" channel="AYMSports.mx">
+    <title lang="en">WBC Fights</title>
+    <category lang="en">Sports</category>
+    <category lang="en">Boxing</category>
   </programme>
-  <programme start="20261224150000 +0000" stop="20261224170000 +0000" channel="tudn.mx">
-    <title lang="es">Fútbol Mexicano Primera División - Monterrey vs. Chivas de Guadalajara</title>
-    <category lang="es">sports</category>
-    <icon src="https://zpmc.tmsimg.com/assets/GNLZZGG003KC906.jpg?w=200" />
-    <episode-num system="dd_seriesid">209608293</episode-num>
-    <episode-num system="dd_progid">1867407791</episode-num>
-    <date>2026-12-03</date>
+  <programme start="20261228113000 +0000" stop="20261228130000 +0000" channel="AYMSports.mx">
+    <title lang="en">Encendiendo las redes</title>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <rating system="MPAA">TV14
+          <value>TV14</value>
+    </rating>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="tudn.mx">
-    <title lang="es">Faitelson sin censura</title>
-    <category lang="es">news</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p26895968_b_v9_aa.jpg?w=200" />
-    <episode-num system="dd_seriesid">1291599738</episode-num>
-    <episode-num system="dd_progid">1257859860</episode-num>
-    <date>2024-03-18</date>
+  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="AYMSports.mx">
+    <title lang="en">Hoy fútbol</title>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <rating system="MPAA">TVPG
+          <value>TVPG</value>
+    </rating>
   </programme>
-  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="tudn.mx">
-    <title lang="es">Hazaña: El deporte vive - Jorge Campos, rey del arco</title>
-    <category lang="es">Biography</category>
-    <category lang="es">Sports talk</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p3032737_e_v9_aa.jpg?w=200" />
+  <programme start="20261228140000 +0000" stop="20261228160000 +0000" channel="AYMSports.mx">
+    <title lang="en">Artes marciales</title>
+    <category lang="en">Sports</category>
+    <category lang="en">Martial Arts</category>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228193000 +0000" channel="AYMSports.mx">
+    <title lang="en">Béisbol Liga Mexicana</title>
+    <category lang="en">Sports</category>
+    <category lang="en">Baseball</category>
   </programme>
   <programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="tudn.mx">
     <title lang="es">Campeones Cup - Inter Miami CF vs. Cruz Azul</title>
@@ -1219,83 +1209,61 @@
     <episode-num system="dd_progid">672394747</episode-num>
     <date>1998-09-06</date>
   </programme>
-  <programme start="20261225034500 +0000" stop="20261225053000 +0000" channel="I168.105154.schedulesdirect.org">
-    <title lang="en">Cañón recortado</title>
-    <date>1992</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p81552_v_v10_aa.jpg?w=360" />
-    <episode-num system="dd_progid">MV00137392.0000</episode-num>
-    <video>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B15</value>
-    </rating>
+  <programme start="20261228090000 +0000" stop="20261228110000 +0000" channel="tudn.mx">
+    <title lang="es">Fútbol Mexicano Femenino Primera División - Toluca vs. Club América</title>
+    <category lang="es">sports</category>
+    <icon src="https://zpmc.tmsimg.com/assets/GNLZZGG003X84CQ.jpg?w=200" />
+    <episode-num system="dd_seriesid">1462558026</episode-num>
+    <episode-num system="dd_progid">1478733180</episode-num>
+    <date>2026-11-15</date>
   </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="I168.105154.schedulesdirect.org">
-    <title lang="en">De pulquero a millonario</title>
-    <date>1982</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p78100_b_v13_aa.jpg?w=360" />
-    <episode-num system="dd_progid">MV00126127.0000</episode-num>
-    <video>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B15</value>
-    </rating>
+  <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="tudn.mx">
+    <title lang="es">La jugada</title>
+    <category lang="es">Sports talk</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p17112717_b_v13_ac.jpg?w=200" />
+    <episode-num system="dd_seriesid">1192421491</episode-num>
+    <episode-num system="dd_progid">673346137</episode-num>
+    <date>1998-09-06</date>
   </programme>
-  <programme start="20261225060000 +0000" stop="20261225071500 +0000" channel="I168.105154.schedulesdirect.org">
-    <title lang="en">De pulquero a millonario</title>
-    <date>1982</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p78100_b_v13_aa.jpg?w=360" />
-    <episode-num system="dd_progid">MV00126127.0000</episode-num>
-    <video>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B15</value>
-    </rating>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="tudn.mx">
+    <title lang="es">Fut en 60 - Liga Femenil, Apertura: Toluca vs. América</title>
+    <category lang="es">Classic sport event</category>
+    <category lang="es">Soccer</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p7941895_b_v9_aa.jpg?w=200" />
+    <episode-num system="xmltv_ns">.25.0</episode-num>
+    <episode-num system="onscreen">S2026E26</episode-num>
+    <date>2026-11-15</date>
   </programme>
-  <programme start="20261225071500 +0000" stop="20261225090000 +0000" channel="I168.105154.schedulesdirect.org">
-    <title lang="en">A Qué le Tiras Cuando Sueñas Mexicano</title>
-    <date>1979</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p51676_p_v10_aa.jpg?w=360" />
-    <episode-num system="dd_progid">MV00027505.0000</episode-num>
-    <video>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-    <star-rating>
-      <value>2/4</value>
-    </star-rating>
+  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="tudn.mx">
+    <title lang="es">La jugada</title>
+    <category lang="es">Sports talk</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p17112717_b_v13_ac.jpg?w=200" />
+    <episode-num system="dd_seriesid">1192421491</episode-num>
+    <episode-num system="dd_progid">674182207</episode-num>
+    <date>1998-09-06</date>
   </programme>
-  <programme start="20261225090000 +0000" stop="20261225103000 +0000" channel="I168.105154.schedulesdirect.org">
-    <title lang="en">Viaje a la luna</title>
-    <date>1958</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p56546_p_v9_aa.jpg?w=360" />
-    <episode-num system="dd_progid">MV00037323.0000</episode-num>
-    <video>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B15</value>
-    </rating>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="tudn.mx">
+    <title lang="es">Hazaña: El deporte vive - Fenómeno béisbol</title>
+    <category lang="es">Biography</category>
+    <category lang="es">Sports talk</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p9666423_e_v9_ab.jpg?w=200" />
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="tudn.mx">
+    <title lang="es">Fútbol Mexicano Femenino Primera División - Monterrey vs. Club América</title>
+    <category lang="es">sports</category>
+    <icon src="https://zpmc.tmsimg.com/assets/GNLZZGG003LZ44W.jpg?w=200" />
+    <episode-num system="dd_seriesid">1462558026</episode-num>
+    <episode-num system="dd_progid">1481261571</episode-num>
+    <date>2026-12-18</date>
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="tudn.mx">
+    <title lang="es">Fut en 60 - Liga MX, Apertura: Monterrey vs. Guadalajara</title>
+    <category lang="es">Classic sport event</category>
+    <category lang="es">Soccer</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p7941895_b_v9_aa.jpg?w=200" />
+    <episode-num system="xmltv_ns">.31.0</episode-num>
+    <episode-num system="onscreen">S2026E32</episode-num>
+    <date>2026-12-03</date>
   </programme>
   <programme start="20261225103000 +0000" stop="20261225120000 +0000" channel="I168.105154.schedulesdirect.org">
     <title lang="en">El vagabundo</title>
@@ -1695,113 +1663,79 @@
       <value>B15</value>
     </rating>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="I188.92197.schedulesdirect.org">
-    <title lang="en">Sexo, amor y cachondeo</title>
-    <date>20170325</date>
-    <category lang="en">Talk</category>
-    <category lang="en">Self improvement</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p13950462_b_v9_aa.jpg?w=360" />
-    <episode-num system="dd_progid">SH02647740.0000</episode-num>
-    <previously-shown start="20170325000000" />
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="I168.105154.schedulesdirect.org">
+    <title lang="en">El Padrino es mi compadre</title>
+    <date>1974</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy drama</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p50932_p_v9_aa.jpg?w=360" />
+    <episode-num system="dd_progid">MV00026303.0000</episode-num>
+    <video>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
     <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
+      <value>B15</value>
     </rating>
   </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="I188.92197.schedulesdirect.org">
-    <title lang="en">Mundo metro</title>
-    <date>20210327</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Public affairs</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p19722933_b_v13_aa.jpg?w=360" />
-    <episode-num system="dd_progid">SH03815161.0000</episode-num>
-    <previously-shown start="20210327000000" />
+  <programme start="20261227060000 +0000" stop="20261227071500 +0000" channel="I168.105154.schedulesdirect.org">
+    <title lang="en">El Padrino es mi compadre</title>
+    <date>1974</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy drama</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p50932_p_v9_aa.jpg?w=360" />
+    <episode-num system="dd_progid">MV00026303.0000</episode-num>
+    <video>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
     <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
+      <value>B15</value>
     </rating>
   </programme>
-  <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="I188.92197.schedulesdirect.org">
-    <title lang="en">Frente a todo</title>
-    <date>20210327</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Biography</category>
-    <category lang="en">Arts/crafts</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p19722909_b_v9_aa.jpg?w=360" />
-    <episode-num system="dd_progid">SH03815157.0000</episode-num>
-    <previously-shown start="20210327000000" />
+  <programme start="20261227071500 +0000" stop="20261227090000 +0000" channel="I168.105154.schedulesdirect.org">
+    <title lang="en">Las computadoras</title>
+    <date>1982</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p58969_v_v10_aa.jpg?w=360" />
+    <episode-num system="dd_progid">MV00042251.0000</episode-num>
+    <video>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
     <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
+      <value>B15</value>
     </rating>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="I188.92197.schedulesdirect.org">
-    <title lang="en">Documentales</title>
-    <date>20200303</date>
-    <category lang="en">Documentary</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p28474404_b_v13_ab.jpg?w=360" />
-    <episode-num system="dd_progid">SH05329025.0000</episode-num>
-    <previously-shown start="20200303000000" />
+  <programme start="20261227090000 +0000" stop="20261227103000 +0000" channel="I168.105154.schedulesdirect.org">
+    <title lang="en">Isla Para Dos</title>
+    <date>1960</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Romance</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p50985_v_v10_aa.jpg?w=360" />
+    <episode-num system="dd_progid">MV00026384.0000</episode-num>
+    <video>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
     <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
+      <value>B15</value>
     </rating>
   </programme>
-  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="I188.92197.schedulesdirect.org">
-    <title lang="en">Sexo, amor y cachondeo</title>
-    <date>20170325</date>
-    <category lang="en">Talk</category>
-    <category lang="en">Self improvement</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p13950462_b_v9_aa.jpg?w=360" />
-    <episode-num system="dd_progid">SH02647740.0000</episode-num>
-    <previously-shown start="20170325000000" />
+  <programme start="20261227103000 +0000" stop="20261227120000 +0000" channel="I168.105154.schedulesdirect.org">
+    <title lang="en">La Gran Aventura del Zorro</title>
+    <date>1976</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Adventure</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p62234_p_v10_aa.jpg?w=360" />
+    <episode-num system="dd_progid">MV00051606.0000</episode-num>
+    <video>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
     <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-  </programme>
-  <programme start="20261225083000 +0000" stop="20261225093000 +0000" channel="I188.92197.schedulesdirect.org">
-    <title lang="en">La entrevista de 24: Estilo</title>
-    <date>20251008</date>
-    <category lang="en">Interview</category>
-    <category lang="en">Anthology</category>
-    <category lang="en">Talk</category>
-    <category lang="en">Self improvement</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p31243578_b_v13_aa.jpg?w=360" />
-    <episode-num system="dd_progid">SH06054879.0000</episode-num>
-    <previously-shown start="20251008000000" />
-  </programme>
-  <programme start="20261225093000 +0000" stop="20261225100000 +0000" channel="I188.92197.schedulesdirect.org">
-    <title lang="en">Yoga y tú</title>
-    <date>20200229</date>
-    <category lang="en">Exercise</category>
-    <category lang="en">Health</category>
-    <category lang="en">Self improvement</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p18011701_b_v13_ab.jpg?w=360" />
-    <episode-num system="dd_progid">SH03450077.0000</episode-num>
-    <previously-shown start="20200229000000" />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-  </programme>
-  <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="I188.92197.schedulesdirect.org">
-    <title lang="en">Yoga y tú</title>
-    <date>20200229</date>
-    <category lang="en">Exercise</category>
-    <category lang="en">Health</category>
-    <category lang="en">Self improvement</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p18011701_b_v13_ab.jpg?w=360" />
-    <episode-num system="dd_progid">SH03450077.0000</episode-num>
-    <previously-shown start="20200229000000" />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="I188.92197.schedulesdirect.org">
-    <title lang="en">Azteca fit</title>
-    <date>20230718</date>
-    <category lang="en">Exercise</category>
-    <category lang="en">Self improvement</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p25238391_b_v9_aa.jpg?w=360" />
-    <episode-num system="dd_progid">SH04814377.0000</episode-num>
-    <previously-shown start="20230718000000" />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
+      <value>B15</value>
     </rating>
   </programme>
   <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="I188.92197.schedulesdirect.org">
@@ -2590,6 +2524,128 @@
     <previously-shown start="20210327000000" />
     <rating system="Dirección General de Radio, Televisión y Cinematografía">
       <value>A</value>
+    </rating>
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">La entrevista de 24: Ficción</title>
+    <date>20251001</date>
+    <category lang="en">Interview</category>
+    <category lang="en">Talk</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p31168004_b_v9_ab.jpg?w=360" />
+    <episode-num system="dd_progid">SH06037065.0000</episode-num>
+    <previously-shown start="20251001000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">DocuFIA</title>
+    <date>20220524</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">News</category>
+    <category lang="en">Public affairs</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p29844375_i_v13_aa.jpg?w=360" />
+    <episode-num system="dd_progid">SH06057145.0000</episode-num>
+    <previously-shown start="20220524000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+  </programme>
+  <programme start="20261227063000 +0000" stop="20261227070000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">DocuFIA</title>
+    <date>20220524</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">News</category>
+    <category lang="en">Public affairs</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p29844375_i_v13_aa.jpg?w=360" />
+    <episode-num system="dd_progid">SH06057145.0000</episode-num>
+    <previously-shown start="20220524000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+  </programme>
+  <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">Documentales</title>
+    <date>20200303</date>
+    <category lang="en">Documentary</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p28474404_b_v13_ab.jpg?w=360" />
+    <episode-num system="dd_progid">SH05329025.0000</episode-num>
+    <previously-shown start="20200303000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+  </programme>
+  <programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">Mundo metro</title>
+    <date>20210327</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Public affairs</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p19722933_b_v13_aa.jpg?w=360" />
+    <episode-num system="dd_progid">SH03815161.0000</episode-num>
+    <previously-shown start="20210327000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+  </programme>
+  <programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">Pase de abordar</title>
+    <date>20181122</date>
+    <category lang="en">Travel</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p16169534_b_v9_aa.jpg?w=360" />
+    <episode-num system="dd_progid">SH03081894.0000</episode-num>
+    <previously-shown start="20181122000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">Yoga y tú</title>
+    <date>20200229</date>
+    <category lang="en">Exercise</category>
+    <category lang="en">Health</category>
+    <category lang="en">Self improvement</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p18011701_b_v13_ab.jpg?w=360" />
+    <episode-num system="dd_progid">SH03450077.0000</episode-num>
+    <previously-shown start="20200229000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+  </programme>
+  <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">Yoga y tú</title>
+    <date>20200229</date>
+    <category lang="en">Exercise</category>
+    <category lang="en">Health</category>
+    <category lang="en">Self improvement</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p18011701_b_v13_ab.jpg?w=360" />
+    <episode-num system="dd_progid">SH03450077.0000</episode-num>
+    <previously-shown start="20200229000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+  </programme>
+  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">Azteca fit</title>
+    <date>20230718</date>
+    <category lang="en">Exercise</category>
+    <category lang="en">Self improvement</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p25238391_b_v9_aa.jpg?w=360" />
+    <episode-num system="dd_progid">SH04814377.0000</episode-num>
+    <previously-shown start="20230718000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+  </programme>
+  <programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="I188.92197.schedulesdirect.org">
+    <title lang="en">Azteca fit</title>
+    <date>20230718</date>
+    <category lang="en">Exercise</category>
+    <category lang="en">Self improvement</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p25238391_b_v9_aa.jpg?w=360" />
+    <episode-num system="dd_progid">SH04814377.0000</episode-num>
+    <previously-shown start="20230718000000" />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
     </rating>
   </programme>
   <programme start="20261225034900 +0000" stop="20261225114900 +0000" channel="I694.45710.schedulesdirect.org">
@@ -4541,71 +4597,6 @@
       <value>A</value>
     </rating>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="I1019.61404.schedulesdirect.org">
-    <title lang="en">La mujer de Judas</title>
-    <sub-title lang="en">Sospechas</sub-title>
-    <date>20020402</date>
-    <category lang="en">Soap</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Romance</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p10752502_b_v9_aa.jpg?w=360" />
-    <episode-num system="dd_progid">EP01916374.0060</episode-num>
-    <episode-num system="xmltv_ns">0.58.</episode-num>
-    <previously-shown start="20020402000000" />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="I1019.61404.schedulesdirect.org">
-    <title lang="en">Quererte así [NEW]</title>
-    <category lang="en">Soap</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p9207384_b_v9_aa.jpg?w=360" />
-    <episode-num system="dd_progid">EP01557479.0096</episode-num>
-    <episode-num system="xmltv_ns">0.78.</episode-num>
-    <new />
-    <premiere />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B15</value>
-    </rating>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="I1019.61404.schedulesdirect.org">
-    <title lang="en">Los Rey</title>
-    <category lang="en">Soap</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p9448868_b_v9_aa.jpg?w=360" />
-    <episode-num system="dd_progid">EP01611418.0085</episode-num>
-    <episode-num system="xmltv_ns">0.23.</episode-num>
-    <previously-shown />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B15</value>
-    </rating>
-  </programme>
-  <programme start="20261225080000 +0000" stop="20261225090000 +0000" channel="I1019.61404.schedulesdirect.org">
-    <title lang="en">Rutas de la vida</title>
-    <category lang="en">Talk</category>
-    <category lang="en">Community</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p21814456_b_v9_aa.jpg?w=360" />
-    <episode-num system="dd_progid">EP04233426.0049</episode-num>
-    <episode-num system="xmltv_ns">0.48.</episode-num>
-    <previously-shown />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225110000 +0000" channel="I1019.61404.schedulesdirect.org">
-    <title lang="en">Cosas de la vida</title>
-    <category lang="en">Talk</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p359532_b_v9_ac.jpg?w=360" />
-    <episode-num system="dd_progid">EP00319922.0057</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <previously-shown />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-  </programme>
   <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="I1019.61404.schedulesdirect.org">
     <title lang="en">La mujer de Judas</title>
     <sub-title lang="en">Sospechas</sub-title>
@@ -4615,7 +4606,7 @@
     <category lang="en">Mystery</category>
     <category lang="en">Romance</category>
     <category lang="en">Thriller</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p10752502_b_v9_aa.jpg?w=360" />
+    <icon src="https://zpmc.tmsimg.com/assets/p20866805_e_v9_aa.jpg?w=360" />
     <episode-num system="dd_progid">EP01916374.0060</episode-num>
     <episode-num system="xmltv_ns">0.58.</episode-num>
     <previously-shown start="20020402000000" />
@@ -4680,7 +4671,7 @@
     <category lang="en">Mystery</category>
     <category lang="en">Romance</category>
     <category lang="en">Thriller</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p10752502_b_v9_aa.jpg?w=360" />
+    <icon src="https://zpmc.tmsimg.com/assets/p20866805_e_v9_aa.jpg?w=360" />
     <episode-num system="dd_progid">EP01916374.0060</episode-num>
     <episode-num system="xmltv_ns">0.58.</episode-num>
     <previously-shown start="20020402000000" />
@@ -4745,7 +4736,7 @@
     <category lang="en">Mystery</category>
     <category lang="en">Romance</category>
     <category lang="en">Thriller</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p10752502_b_v9_aa.jpg?w=360" />
+    <icon src="https://zpmc.tmsimg.com/assets/p20866805_e_v9_aa.jpg?w=360" />
     <episode-num system="dd_progid">EP01916374.0061</episode-num>
     <episode-num system="xmltv_ns">0.59.</episode-num>
     <previously-shown start="20020402000000" />
@@ -4810,7 +4801,7 @@
     <category lang="en">Mystery</category>
     <category lang="en">Romance</category>
     <category lang="en">Thriller</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p10752502_b_v9_aa.jpg?w=360" />
+    <icon src="https://zpmc.tmsimg.com/assets/p20866805_e_v9_aa.jpg?w=360" />
     <episode-num system="dd_progid">EP01916374.0061</episode-num>
     <episode-num system="xmltv_ns">0.59.</episode-num>
     <previously-shown start="20020402000000" />
@@ -4875,7 +4866,7 @@
     <category lang="en">Mystery</category>
     <category lang="en">Romance</category>
     <category lang="en">Thriller</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p10752502_b_v9_aa.jpg?w=360" />
+    <icon src="https://zpmc.tmsimg.com/assets/p20866805_e_v9_aa.jpg?w=360" />
     <episode-num system="dd_progid">EP01916374.0061</episode-num>
     <episode-num system="xmltv_ns">0.59.</episode-num>
     <previously-shown start="20020402000000" />
@@ -4941,26 +4932,35 @@
     <category lang="en">Mystery</category>
     <category lang="en">Romance</category>
     <category lang="en">Thriller</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p10752502_b_v9_aa.jpg?w=360" />
+    <icon src="https://zpmc.tmsimg.com/assets/p20866805_e_v9_aa.jpg?w=360" />
     <episode-num system="dd_progid">EP01916374.0171</episode-num>
     <previously-shown />
     <rating system="Dirección General de Radio, Televisión y Cinematografía">
       <value>B</value>
     </rating>
   </programme>
-  <programme start="20261225030000 +0000" stop="20261225070000 +0000" channel="I1228.111945.gracenote.com">
-    <title lang="en">Zona Futbol</title>
-    <category lang="en">Series</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p17358114_b_v10_ac.jpg?w=360" />
-    <episode-num system="dd_progid">SH03310504.0000</episode-num>
+  <programme start="20261227070000 +0000" stop="20261227100000 +0000" channel="I1019.61404.schedulesdirect.org">
+    <title lang="en">Rutas de la vida</title>
+    <sub-title lang="en">Maratón de capítulos</sub-title>
+    <category lang="en">Talk</category>
+    <category lang="en">Community</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p21814456_b_v9_aa.jpg?w=360" />
+    <episode-num system="dd_progid">EP04233426.0065</episode-num>
     <previously-shown />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261225110000 +0000" channel="I1228.111945.gracenote.com">
-    <title lang="en">Zona Futbol</title>
-    <category lang="en">Series</category>
-    <icon src="https://zpmc.tmsimg.com/assets/p17358114_b_v10_ac.jpg?w=360" />
-    <episode-num system="dd_progid">SH03310504.0000</episode-num>
+  <programme start="20261227100000 +0000" stop="20261227120000 +0000" channel="I1019.61404.schedulesdirect.org">
+    <title lang="en">Cosas de la vida</title>
+    <category lang="en">Talk</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p359532_b_v9_ac.jpg?w=360" />
+    <episode-num system="dd_progid">EP00319922.0128</episode-num>
+    <episode-num system="xmltv_ns">0.51.</episode-num>
     <previously-shown />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
   </programme>
   <programme start="20261225110000 +0000" stop="20261225150000 +0000" channel="I1228.111945.gracenote.com">
     <title lang="en">Zona Futbol</title>
@@ -5039,41 +5039,12 @@
     <episode-num system="dd_progid">SH03310504.0000</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="FoxSports1.us">
-    <title>First Things First  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="FoxSports1.us">
-    <title>First Things First: OT  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="FoxSports1.us">
-    <title>The Gronk &amp; Jules Show  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="FoxSports1.us">
-    <title>NFL Films Presents : Juice's Dream</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="FoxSports1.us">
-    <title>The Clay Travis Show</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="FoxSports1.us">
-    <title>The Joel Klatt Show: A College Football Podcast : Mailbag Special</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="FoxSports1.us">
-    <title>Stihl Timbersports : North American Women's Cup</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="FoxSports1.us">
-    <title>Stihl Timbersports : North American Trophy</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="FoxSports1.us">
-    <title>Stihl Timbersports : Women's World Championship</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="FoxSports1.us">
-    <title>Stihl Timbersports : World Trophy</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="FoxSports1.us">
-    <title>Pokerstars Big Game on Tour : Episode 8</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="FoxSports1.us">
-    <title>Pokerstars Big Game on Tour : Episode 9</title>
+  <programme start="20261227080000 +0000" stop="20261227110000 +0000" channel="I1228.111945.gracenote.com">
+    <title lang="en">Zona Futbol</title>
+    <category lang="en">Series</category>
+    <icon src="https://zpmc.tmsimg.com/assets/p17358114_b_v10_ac.jpg?w=360" />
+    <episode-num system="dd_progid">SH03310504.0000</episode-num>
+    <previously-shown />
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="FoxSports1.us">
     <title>Pokerstars Big Game on Tour : Episode 10</title>
@@ -5239,24 +5210,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228070000 +0000" channel="FoxSports1.us">
     <title>The Team: Michigan Football : The Eye of the Storm</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="FoxDeportes.us">
-    <title>Fútbol Copa do Brasil : Grêmio vs. Palmeiras</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="FoxDeportes.us">
-    <title>Referentes  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="FoxDeportes.us">
-    <title>Mother Soccer  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="FoxDeportes.us">
-    <title>Supercopa de Arabia Saudita : Final: Al Ahli vs. Al Nassr</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225040000 +0000" channel="FoxDeportes.us">
-    <title>Chivas en Fox Deportes : Apertura 2026, Final de Vuelta: Guadalajara vs. Cruz Azul</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="FoxDeportes.us">
-    <title>FOX 365  ᴺᵉʷ</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="FoxDeportes.us">
     <title>Cuadro titular  ᴺᵉʷ</title>
@@ -5483,45 +5436,6 @@
   <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="FoxDeportes.us">
     <title>Cuadro titular  ᴺᵉʷ</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="PBSKQED.us">
-    <title>Rosie's Rules</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224213000 +0000" channel="PBSKQED.us">
-    <title>Wild Kratts: A Creature Christmas</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="PBSKQED.us">
-    <title>Molly of Denali</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="PBSKQED.us">
-    <title>Ask This Old House</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="PBSKQED.us">
-    <title>BBC World News America</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="PBSKQED.us">
-    <title>PBS News Hour  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="PBSKQED.us">
-    <title>Amanpour and Company</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="PBSKQED.us">
-    <title>BBC News The World Today</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="PBSKQED.us">
-    <title>BBC World News America</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="PBSKQED.us">
-    <title>PBS News Hour</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="PBSKQED.us">
-    <title>Cook's Country</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="PBSKQED.us">
-    <title>Check, Please! Bay Area  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="PBSKQED.us">
-    <title>Mystery Road  ᴺᵉʷ</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="PBSKQED.us">
     <title>Bookish</title>
   </programme>
@@ -5738,38 +5652,44 @@
   <programme start="20261227060000 +0000" stop="20261227080000 +0000" channel="PBSKQED.us">
     <title>Call the Midwife</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="FOXKTVU.us">
-    <title>The Jennifer Hudson Show</title>
+  <programme start="20261227080000 +0000" stop="20261227100000 +0000" channel="PBSKQED.us">
+    <title>Call the Midwife</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="FOXKTVU.us">
-    <title>25 Words or Less</title>
+  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="PBSKQED.us">
+    <title>Cinema Nomad</title>
   </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="FOXKTVU.us">
-    <title>25 Words or Less</title>
+  <programme start="20261227110000 +0000" stop="20261227113000 +0000" channel="PBSKQED.us">
+    <title>This American Land</title>
   </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="FOXKTVU.us">
-    <title>TMZ  ᴺᵉʷ</title>
+  <programme start="20261227113000 +0000" stop="20261227120000 +0000" channel="PBSKQED.us">
+    <title>Destination London: Preparing for the Parade</title>
   </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="FOXKTVU.us">
-    <title>Extra  ᴺᵉʷ</title>
+  <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="PBSKQED.us">
+    <title>Austin City Limits</title>
   </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="FOXKTVU.us">
-    <title>TMZ Live  ᴺᵉʷ</title>
+  <programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="PBSKQED.us">
+    <title>Check, Please! Bay Area</title>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="FOXKTVU.us">
-    <title>KTVU FOX 2 News at 4pm  ᴸᶦᵛᵉ</title>
+  <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="PBSKQED.us">
+    <title>Rick Steves' Europe</title>
   </programme>
-  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="FOXKTVU.us">
-    <title>KTVU FOX 2 News at 5pm  ᴸᶦᵛᵉ</title>
+  <programme start="20261227140000 +0000" stop="20261227143000 +0000" channel="PBSKQED.us">
+    <title>Skillsville</title>
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="FOXKTVU.us">
-    <title>West Coast News Wrap  ᴺᵉʷ</title>
+  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="PBSKQED.us">
+    <title>Super Why's Comic Book Adventures</title>
   </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="FOXKTVU.us">
-    <title>West Coast News Wrap  ᴺᵉʷ</title>
+  <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="PBSKQED.us">
+    <title>Phoebe &amp; Jay</title>
   </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="FOXKTVU.us">
-    <title>TMZ Live  ᴺᵉʷ</title>
+  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="PBSKQED.us">
+    <title>Sesame Street  ᴺᵉʷ</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="PBSKQED.us">
+    <title>The Best of the Joy of Painting</title>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227170000 +0000" channel="PBSKQED.us">
+    <title>J Schwanke's Life in Bloom</title>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="FOXKTVU.us">
     <title>Hell's Kitchen</title>
@@ -6080,24 +6000,6 @@
   <programme start="20261228053100 +0000" stop="20261228060000 +0000" channel="FOXKTVU.us">
     <title>Grimsburg  ᴺᵉʷ</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="NBAtv.us">
-    <title>NBA Shot Clock: Games of the Night  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="NBAtv.us">
-    <title>NBA Action  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261225003000 +0000" channel="NBAtv.us">
-    <title>NBA TV Marquee Matchup : 2016 Christmas Classic: Golden State vs. Cleveland ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225013000 +0000" channel="NBAtv.us">
-    <title>The Association : Christmas Preview ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="NBAtv.us">
-    <title>NBA Rooks : Idols ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="NBAtv.us">
-    <title>NBA Shot Clock: Christmas Edition</title>
-  </programme>
   <programme start="20261225030000 +0000" stop="20261225060000 +0000" channel="NBAtv.us">
     <title>Hardwood Classics : 2025 Christmas Classic: Minnesota at Denver ᴺᵉʷ</title>
   </programme>
@@ -6331,60 +6233,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="NBAtv.us">
     <title>Full Court</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes1.us">
-    <title>ViX Premium Deportes 1</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes1.us">
     <title>ViX Premium Deportes 1</title>
@@ -6823,60 +6671,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes1.us">
     <title>ViX Premium Deportes 1</title>
-  </programme>
-  <programme start="20261224195000 +0000" stop="20261224202000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261224202000 +0000" stop="20261224205000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261224205000 +0000" stop="20261224212000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261224212000 +0000" stop="20261224215000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261224215000 +0000" stop="20261224222000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261224222000 +0000" stop="20261224225000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261224225000 +0000" stop="20261224232000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261224232000 +0000" stop="20261224235000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261224235000 +0000" stop="20261225002000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261225002000 +0000" stop="20261225005000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261225005000 +0000" stop="20261225012000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261225012000 +0000" stop="20261225015000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261225015000 +0000" stop="20261225022000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261225022000 +0000" stop="20261225025000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261225025000 +0000" stop="20261225032000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261225032000 +0000" stop="20261225035000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261225035000 +0000" stop="20261225042000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
-  </programme>
-  <programme start="20261225042000 +0000" stop="20261225045000 +0000" channel="VixPremiumDeportes2.us">
-    <title>ViX Premium Deportes 2</title>
   </programme>
   <programme start="20261225045000 +0000" stop="20261225052000 +0000" channel="VixPremiumDeportes2.us">
     <title>ViX Premium Deportes 2</title>
@@ -7319,60 +7113,6 @@
   <programme start="20261228055000 +0000" stop="20261228062000 +0000" channel="VixPremiumDeportes2.us">
     <title>ViX Premium Deportes 2</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes3.us">
-    <title>ViX Premium Deportes 3</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes3.us">
     <title>ViX Premium Deportes 3</title>
   </programme>
@@ -7810,60 +7550,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes3.us">
     <title>ViX Premium Deportes 3</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes4.us">
-    <title>ViX Premium Deportes 4</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes4.us">
     <title>ViX Premium Deportes 4</title>
@@ -8303,60 +7989,6 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes4.us">
     <title>ViX Premium Deportes 4</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes5.us">
-    <title>ViX Premium Deportes 5</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes5.us">
     <title>ViX Premium Deportes 5</title>
   </programme>
@@ -8794,60 +8426,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes5.us">
     <title>ViX Premium Deportes 5</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes6.us">
-    <title>ViX Premium Deportes 6</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes6.us">
     <title>ViX Premium Deportes 6</title>
@@ -9287,60 +8865,6 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes6.us">
     <title>ViX Premium Deportes 6</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes7.us">
-    <title>ViX Premium Deportes 7</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes7.us">
     <title>ViX Premium Deportes 7</title>
   </programme>
@@ -9778,60 +9302,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes7.us">
     <title>ViX Premium Deportes 7</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes8.us">
-    <title>ViX Premium Deportes 8</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes8.us">
     <title>ViX Premium Deportes 8</title>
@@ -10271,60 +9741,6 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes8.us">
     <title>ViX Premium Deportes 8</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes9.us">
-    <title>ViX Premium Deportes 9</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes9.us">
     <title>ViX Premium Deportes 9</title>
   </programme>
@@ -10762,60 +10178,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes9.us">
     <title>ViX Premium Deportes 9</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes10.us">
-    <title>ViX Premium Deportes 10</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes10.us">
     <title>ViX Premium Deportes 10</title>
@@ -11255,60 +10617,6 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes10.us">
     <title>ViX Premium Deportes 10</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes11.us">
-    <title>ViX Premium Deportes 11</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes11.us">
     <title>ViX Premium Deportes 11</title>
   </programme>
@@ -11746,60 +11054,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes11.us">
     <title>ViX Premium Deportes 11</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes12.us">
-    <title>ViX Premium Deportes 12</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes12.us">
     <title>ViX Premium Deportes 12</title>
@@ -12239,60 +11493,6 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes12.us">
     <title>ViX Premium Deportes 12</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes13.us">
-    <title>ViX Premium Deportes 13</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes13.us">
     <title>ViX Premium Deportes 13</title>
   </programme>
@@ -12730,60 +11930,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes13.us">
     <title>ViX Premium Deportes 13</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes14.us">
-    <title>ViX Premium Deportes 14</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes14.us">
     <title>ViX Premium Deportes 14</title>
@@ -13223,60 +12369,6 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes14.us">
     <title>ViX Premium Deportes 14</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes15.us">
-    <title>ViX Premium Deportes 15</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes15.us">
     <title>ViX Premium Deportes 15</title>
   </programme>
@@ -13714,60 +12806,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes15.us">
     <title>ViX Premium Deportes 15</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes16.us">
-    <title>ViX Premium Deportes 16</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes16.us">
     <title>ViX Premium Deportes 16</title>
@@ -14207,60 +13245,6 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes16.us">
     <title>ViX Premium Deportes 16</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes17.us">
-    <title>ViX Premium Deportes 17</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes17.us">
     <title>ViX Premium Deportes 17</title>
   </programme>
@@ -14698,60 +13682,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes17.us">
     <title>ViX Premium Deportes 17</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes18.us">
-    <title>ViX Premium Deportes 18</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes18.us">
     <title>ViX Premium Deportes 18</title>
@@ -15191,60 +14121,6 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes18.us">
     <title>ViX Premium Deportes 18</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes19.us">
-    <title>ViX Premium Deportes 19</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes19.us">
     <title>ViX Premium Deportes 19</title>
   </programme>
@@ -15682,60 +14558,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes19.us">
     <title>ViX Premium Deportes 19</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="VixPremiumDeportes20.us">
-    <title>ViX Premium Deportes 20</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="VixPremiumDeportes20.us">
     <title>ViX Premium Deportes 20</title>
@@ -16175,25 +14997,16 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="VixPremiumDeportes20.us">
     <title>ViX Premium Deportes 20</title>
   </programme>
-  <programme start="20261224163000 +0000" stop="20261224203000 +0000" channel="BossSports.NBA_Teams.miamiheat">
-    <title>Live in 1 day: MIA @ BOS</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261225003000 +0000" channel="BossSports.NBA_Teams.miamiheat">
-    <title>Live in 23 hours: MIA @ BOS</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225043000 +0000" channel="BossSports.NBA_Teams.miamiheat">
-    <title>Live in 19 hours: MIA @ BOS</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225083000 +0000" channel="BossSports.NBA_Teams.miamiheat">
+  <programme start="20261225040000 +0000" stop="20261225080000 +0000" channel="BossSports.NBA_Teams.miamiheat">
     <title>Live in 15 hours: MIA @ BOS</title>
   </programme>
-  <programme start="20261225083000 +0000" stop="20261225123000 +0000" channel="BossSports.NBA_Teams.miamiheat">
+  <programme start="20261225080000 +0000" stop="20261225120000 +0000" channel="BossSports.NBA_Teams.miamiheat">
     <title>Live in 11 hours: MIA @ BOS</title>
   </programme>
-  <programme start="20261225123000 +0000" stop="20261225163000 +0000" channel="BossSports.NBA_Teams.miamiheat">
+  <programme start="20261225120000 +0000" stop="20261225160000 +0000" channel="BossSports.NBA_Teams.miamiheat">
     <title>Live in 7 hours: MIA @ BOS</title>
   </programme>
-  <programme start="20261225163000 +0000" stop="20261225193000 +0000" channel="BossSports.NBA_Teams.miamiheat">
+  <programme start="20261225160000 +0000" stop="20261225193000 +0000" channel="BossSports.NBA_Teams.miamiheat">
     <title>Live in 3 hours: MIA @ BOS</title>
   </programme>
   <programme start="20261225193000 +0000" stop="20261225233000 +0000" channel="BossSports.NBA_Teams.miamiheat">
@@ -16226,47 +15039,44 @@
   <programme start="20261227073000 +0000" stop="20261227113000 +0000" channel="BossSports.NBA_Teams.miamiheat">
     <title>Live in 15 hours: CHA @ MIA</title>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224210000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
-    <title>Live in 2 days: TOR @ ORL</title>
+  <programme start="20261227113000 +0000" stop="20261227153000 +0000" channel="BossSports.NBA_Teams.miamiheat">
+    <title>Live in 11 hours: CHA @ MIA</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261225010000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
-    <title>Live in 2 days: TOR @ ORL</title>
+  <programme start="20261227153000 +0000" stop="20261227193000 +0000" channel="BossSports.NBA_Teams.miamiheat">
+    <title>Live in 7 hours: CHA @ MIA</title>
   </programme>
-  <programme start="20261225010000 +0000" stop="20261225050000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+  <programme start="20261225040000 +0000" stop="20261225080000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
     <title>Live in 1 day: TOR @ ORL</title>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225090000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+  <programme start="20261225080000 +0000" stop="20261225120000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
     <title>Live in 1 day: TOR @ ORL</title>
   </programme>
-  <programme start="20261225090000 +0000" stop="20261225130000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+  <programme start="20261225120000 +0000" stop="20261225160000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
     <title>Live in 1 day: TOR @ ORL</title>
   </programme>
-  <programme start="20261225130000 +0000" stop="20261225170000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+  <programme start="20261225160000 +0000" stop="20261225200000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
     <title>Live in 1 day: TOR @ ORL</title>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225210000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+  <programme start="20261225200000 +0000" stop="20261226000000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
     <title>Live in 1 day: TOR @ ORL</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226010000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+  <programme start="20261226000000 +0000" stop="20261226040000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
     <title>Live in 1 day: TOR @ ORL</title>
   </programme>
-  <programme start="20261226010000 +0000" stop="20261226050000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
-    <title>Live in 23 hours: TOR @ ORL</title>
+  <programme start="20261226040000 +0000" stop="20261226080000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+    <title>Live in 20 hours: TOR @ ORL</title>
   </programme>
-  <programme start="20261226050000 +0000" stop="20261226090000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
-    <title>Live in 19 hours: TOR @ ORL</title>
+  <programme start="20261226080000 +0000" stop="20261226120000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+    <title>Live in 16 hours: TOR @ ORL</title>
   </programme>
-  <programme start="20261226090000 +0000" stop="20261226130000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
-    <title>Live in 15 hours: TOR @ ORL</title>
+  <programme start="20261226120000 +0000" stop="20261226160000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+    <title>Live in 12 hours: TOR @ ORL</title>
   </programme>
-  <programme start="20261226130000 +0000" stop="20261226170000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
-    <title>Live in 11 hours: TOR @ ORL</title>
+  <programme start="20261226160000 +0000" stop="20261226200000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+    <title>Live in 8 hours: TOR @ ORL</title>
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226210000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
-    <title>Live in 7 hours: TOR @ ORL</title>
-  </programme>
-  <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
-    <title>Live in 3 hours: TOR @ ORL</title>
+  <programme start="20261226200000 +0000" stop="20261227000000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+    <title>Live in 4 hours: TOR @ ORL</title>
   </programme>
   <programme start="20261227000000 +0000" stop="20261227040000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
     <title>NBA: Raptors at Magicᴸᶦᵛᵉ</title>
@@ -16274,32 +15084,14 @@
   <programme start="20261227040000 +0000" stop="20261227080000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
     <title>Signing Off</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="TUDN.us">
-    <title>Liga MX en 60 : Monterrey vs. Guadalajara</title>
+  <programme start="20261227080000 +0000" stop="20261227120000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+    <title>Signing Off</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="TUDN.us">
-    <title>Liga MX Femenil en 60 : América vs. Rayadas</title>
+  <programme start="20261227120000 +0000" stop="20261227160000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+    <title>Signing Off</title>
   </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="TUDN.us">
-    <title>UEFA Europa League en 60 : Olympique de Marseille vs. Celta Vigo</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="TUDN.us">
-    <title>Campeonato W de Concacaf 2026 en 60 : Canadá vs. México</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="TUDN.us">
-    <title>Campeonato W de Concacaf 2026 en 60 : Panamá vs. Haití</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="TUDN.us">
-    <title>Línea de cuatro</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="TUDN.us">
-    <title>Faitelson sin censura</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="TUDN.us">
-    <title>Contacto deportivo</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="TUDN.us">
-    <title>Línea de cuatro</title>
+  <programme start="20261227160000 +0000" stop="20261227200000 +0000" channel="BossSports.NBA_Teams.torontoraptors">
+    <title>Live in 1 day: NO @ TOR</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="TUDN.us">
     <title>Contacto deportivo</title>
@@ -16520,27 +15312,6 @@
   <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="TUDN.us">
     <title>La jugada  ᴸᶦᵛᵉ</title>
   </programme>
-  <programme start="20261224193000 +0000" stop="20261224230000 +0000" channel="ESPNDeportes.us">
-    <title>College Football : Isleta New Mexico Bowl: Wyoming vs. Tulane ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="ESPNDeportes.us">
-    <title>SportsCenter  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="ESPNDeportes.us">
-    <title>Ahora o nunca : Lo mejor y lo peor del 2026</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="ESPNDeportes.us">
-    <title>SportsCenter : Brindis y propósitos del año</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="ESPNDeportes.us">
-    <title>El día que Diego regresó al Azteca</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="ESPNDeportes.us">
-    <title>SportsCenter  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="ESPNDeportes.us">
-    <title>SportsCenter  ᴺᵉʷ</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="ESPNDeportes.us">
     <title>Fútbol picante : Chivas: De vuelta a la gloria</title>
   </programme>
@@ -16717,36 +15488,6 @@
   </programme>
   <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="ESPNDeportes.us">
     <title>SportsCenter  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="UnivisionKDTV.us">
-    <title>Noticiero N+ Univision: Edición digital  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="UnivisionKDTV.us">
-    <title>Edición digital CA  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224230000 +0000" channel="UnivisionKDTV.us">
-    <title>¡Siéntese quien pueda!  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="UnivisionKDTV.us">
-    <title>Desiguales  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="UnivisionKDTV.us">
-    <title>El gordo y la flaca  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="UnivisionKDTV.us">
-    <title>Primer impacto  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="UnivisionKDTV.us">
-    <title>Noticias 14  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="UnivisionKDTV.us">
-    <title>Noticiero N+ Univision  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="UnivisionKDTV.us">
-    <title>La rosa de Guadalupe  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="UnivisionKDTV.us">
-    <title>Sabor a ti, entre historias y secretos  ᴺᵉʷ</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="UnivisionKDTV.us">
     <title>Tierra de amor y coraje  ᴺᵉʷ</title>
@@ -16943,23 +15684,41 @@
   <programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="UnivisionKDTV.us">
     <title>Noticiero N+ Univision: Fin de semana  ᴸᶦᵛᵉ</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="UniMasKTFK.us">
-    <title>Corazón salvaje  ᴺᵉʷ</title>
+  <programme start="20261227080000 +0000" stop="20261227103000 +0000" channel="UnivisionKDTV.us">
+    <title>The Chronicles of Narnia: The Voyage of the Dawn Treader</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224230000 +0000" channel="UniMasKTFK.us">
-    <title>Me atrevo a amarte  ᴺᵉʷ</title>
+  <programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="UnivisionKDTV.us">
+    <title>Santa Rosa</title>
   </programme>
-  <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="UniMasKTFK.us">
-    <title>Deck the Halls  ᴺᵉʷ</title>
+  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="UnivisionKDTV.us">
+    <title>Santa Rosa</title>
   </programme>
-  <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="UniMasKTFK.us">
-    <title>12 Dates of Christmas  ᴺᵉʷ</title>
+  <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="UnivisionKDTV.us">
+    <title>Santa Rosa</title>
   </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="UniMasKTFK.us">
-    <title>¿Quién caerá?  ᴺᵉʷ</title>
+  <programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="UnivisionKDTV.us">
+    <title>Nosotros los guapos</title>
   </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="UniMasKTFK.us">
-    <title>¿Quién caerá? Kids  ᴺᵉʷ</title>
+  <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="UnivisionKDTV.us">
+    <title>Noticiero N+ Univision: Fin de semana</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227143000 +0000" channel="UnivisionKDTV.us">
+    <title>Los González</title>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="UnivisionKDTV.us">
+    <title>Programa pagado</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="UnivisionKDTV.us">
+    <title>Programa pagado</title>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="UnivisionKDTV.us">
+    <title>Programa pagado</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="UnivisionKDTV.us">
+    <title>Programa pagado</title>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227170000 +0000" channel="UnivisionKDTV.us">
+    <title>Programa pagado</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225070000 +0000" channel="UniMasKTFK.us">
     <title>Jingle All the Way  ᴺᵉʷ</title>
@@ -17186,39 +15945,6 @@
   <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="UniMasKTFK.us">
     <title>I Am Legend</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="TelemundoKSTS.us">
-    <title>Noticiero Telemundo California</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="TelemundoKSTS.us">
-    <title>Noticias Telemundo mediodía  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="TelemundoKSTS.us">
-    <title>En casa con Telemundo  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="TelemundoKSTS.us">
-    <title>En casa con Telemundo  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="TelemundoKSTS.us">
-    <title>La mesa caliente  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="TelemundoKSTS.us">
-    <title>Al rojo vivo  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="TelemundoKSTS.us">
-    <title>Noticiero Telemundo 48</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="TelemundoKSTS.us">
-    <title>Noticiero Telemundo California</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="TelemundoKSTS.us">
-    <title>Noticiero Telemundo 48</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="TelemundoKSTS.us">
-    <title>Noticias Telemundo  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225050000 +0000" channel="TelemundoKSTS.us">
-    <title>Exatlón Estados Unidos : La velocidad les da poder ᴺᵉʷ</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225070000 +0000" channel="TelemundoKSTS.us">
     <title>Home Alone</title>
   </programme>
@@ -17422,51 +16148,6 @@
   </programme>
   <programme start="20261228035800 +0000" stop="20261228060000 +0000" channel="TelemundoKSTS.us">
     <title>Exatlón Estados Unidos  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="MeTV.us">
-    <title>The Rifleman</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="MeTV.us">
-    <title>The Rifleman</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="MeTV.us">
-    <title>Wagon Train</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="MeTV.us">
-    <title>Emergency!</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="MeTV.us">
-    <title>M*A*S*H</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="MeTV.us">
-    <title>M*A*S*H</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="MeTV.us">
-    <title>M*A*S*H</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="MeTV.us">
-    <title>M*A*S*H</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="MeTV.us">
-    <title>The Andy Griffith Show</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="MeTV.us">
-    <title>The Andy Griffith Show</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="MeTV.us">
-    <title>Everybody Loves Raymond</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="MeTV.us">
-    <title>Everybody Loves Raymond</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="MeTV.us">
-    <title>The Golden Girls</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="MeTV.us">
-    <title>The Golden Girls</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="MeTV.us">
-    <title>Carol Burnett and Friends</title>
   </programme>
   <programme start="20261225043000 +0000" stop="20261225053500 +0000" channel="MeTV.us">
     <title>Perry Mason</title>
@@ -17789,51 +16470,6 @@
   <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="MeTV.us">
     <title>The Dick Van Dyke Show</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="CBSWCBS.us">
-    <title>Judge Judy</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="CBSWCBS.us">
-    <title>Adam's Law  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="CBSWCBS.us">
-    <title>Hot Bench</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="CBSWCBS.us">
-    <title>Hot Bench</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="CBSWCBS.us">
-    <title>CBS News New York 5pm  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="CBSWCBS.us">
-    <title>Finding Purpose In Parkinson's</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="CBSWCBS.us">
-    <title>CBS News New York 6pm  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="CBSWCBS.us">
-    <title>CBS Evening News  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="CBSWCBS.us">
-    <title>Inside Edition  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="CBSWCBS.us">
-    <title>Entertainment Tonight  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="CBSWCBS.us">
-    <title>Georgie &amp; Mandy's First Marriage</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="CBSWCBS.us">
-    <title>Georgie &amp; Mandy's First Marriage</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225025900 +0000" channel="CBSWCBS.us">
-    <title>Ghosts</title>
-  </programme>
-  <programme start="20261225025900 +0000" stop="20261225040000 +0000" channel="CBSWCBS.us">
-    <title>Ghosts</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043500 +0000" channel="CBSWCBS.us">
-    <title>CBS News New York 11pm  ᴺᵉʷ</title>
-  </programme>
   <programme start="20261225043500 +0000" stop="20261225050500 +0000" channel="CBSWCBS.us">
     <title>Comics Unleashed With Byron Allen</title>
   </programme>
@@ -18113,42 +16749,6 @@
   <programme start="20261228053500 +0000" stop="20261228060500 +0000" channel="CBSWCBS.us">
     <title>Joni Table Talk</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="NBCKNTV.us">
-    <title>NBC News Daily  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="NBCKNTV.us">
-    <title>Dateline</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="NBCKNTV.us">
-    <title>NBC News Daily</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="NBCKNTV.us">
-    <title>NBC Bay Area News at 3</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="NBCKNTV.us">
-    <title>NBC Nightly News With Tom Llamas  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="NBCKNTV.us">
-    <title>NBC Bay Area News at 4:30  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="NBCKNTV.us">
-    <title>NBC Bay Area News at 5  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="NBCKNTV.us">
-    <title>NBC Bay Area News at 5:30  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="NBCKNTV.us">
-    <title>NBC Bay Area News at 6  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="NBCKNTV.us">
-    <title>NBC Nightly News With Tom Llamas  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="NBCKNTV.us">
-    <title>NBC Bay Area News Tonight</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="NBCKNTV.us">
-    <title>Hollywood Reeltime</title>
-  </programme>
   <programme start="20261225040000 +0000" stop="20261225070000 +0000" channel="NBCKNTV.us">
     <title>It's a Wonderful Life</title>
   </programme>
@@ -18412,39 +17012,6 @@
   </programme>
   <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="NBCKNTV.us">
     <title>NBC Bay Area News</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="CWKRON.us">
-    <title>Weird Earth</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="CWKRON.us">
-    <title>Weird Earth</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="CWKRON.us">
-    <title>Weather Gone Viral</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="CWKRON.us">
-    <title>Weather Gone Viral</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="CWKRON.us">
-    <title>KRON4 Presents: People Behaving Badly</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="CWKRON.us">
-    <title>KRON 4 News at 5pm  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="CWKRON.us">
-    <title>KRON 4 News at 5:30pm  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="CWKRON.us">
-    <title>KRON 4 News at 6pm  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="CWKRON.us">
-    <title>KRON 4 News at 6:30pm  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="CWKRON.us">
-    <title>Inside Edition  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="CWKRON.us">
-    <title>Entertainment Tonight  ᴺᵉʷ</title>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="CWKRON.us">
     <title>The 94th Annual Hollywood Christmas Parade</title>
@@ -18719,42 +17286,6 @@
   <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="CWKRON.us">
     <title>Freddie Mercury: The Final Act</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="ABCKGO.us">
-    <title>GMA3  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="ABCKGO.us">
-    <title>Tamron Hall</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="ABCKGO.us">
-    <title>General Hospital</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="ABCKGO.us">
-    <title>ABC7 Eyewitness News 3:00PM  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="ABCKGO.us">
-    <title>ABC World News Tonight With David Muir  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="ABCKGO.us">
-    <title>ABC7 Eyewitness News 4:00PM  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="ABCKGO.us">
-    <title>ABC7 Eyewitness News 5:00PM  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="ABCKGO.us">
-    <title>ABC World News Tonight With David Muir</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="ABCKGO.us">
-    <title>ABC7 Eyewitness News 6:00PM  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="ABCKGO.us">
-    <title>Jeopardy!  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="ABCKGO.us">
-    <title>Wheel of Fortune  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043600 +0000" channel="ABCKGO.us">
-    <title>Mickey's Home Alone  ᴺᵉʷ</title>
-  </programme>
   <programme start="20261225043600 +0000" stop="20261225070000 +0000" channel="ABCKGO.us">
     <title>Home Alone</title>
   </programme>
@@ -18952,57 +17483,6 @@
   </programme>
   <programme start="20261228043200 +0000" stop="20261228070000 +0000" channel="ABCKGO.us">
     <title>Mufasa: The Lion King</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="CBSKPIX.us">
-    <title>CBS News Bay Area: Afternoon Edition  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="CBSKPIX.us">
-    <title>The Bold and the Beautiful  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="CBSKPIX.us">
-    <title>Beyond the Gates</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="CBSKPIX.us">
-    <title>The Drew Barrymore Show</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="CBSKPIX.us">
-    <title>The Drew Barrymore Show</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="CBSKPIX.us">
-    <title>Hot Bench</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="CBSKPIX.us">
-    <title>Hot Bench</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="CBSKPIX.us">
-    <title>Judge Judy</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="CBSKPIX.us">
-    <title>Adam's Law  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="CBSKPIX.us">
-    <title>CBS News Bay Area: Evening Edition 5pm  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="CBSKPIX.us">
-    <title>Holiday Lights  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="CBSKPIX.us">
-    <title>CBS News Bay Area With Juliette Goodrich  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="CBSKPIX.us">
-    <title>CBS Evening News</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="CBSKPIX.us">
-    <title>CBS News Bay Area With Juliette Goodrich  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="CBSKPIX.us">
-    <title>Family Feud</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="CBSKPIX.us">
-    <title>Georgie &amp; Mandy's First Marriage</title>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="CBSKPIX.us">
-    <title>Georgie &amp; Mandy's First Marriage</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225055900 +0000" channel="CBSKPIX.us">
     <title>Ghosts</title>
@@ -19285,57 +17765,6 @@
   </programme>
   <programme start="20261228040000 +0000" stop="20261228063200 +0000" channel="CBSKPIX.us">
     <title>The 49th Annual Kennedy Center Honors  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="KPIX+KPYX.us">
-    <title>Judge Judy</title>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="KPIX+KPYX.us">
-    <title>Adam's Law  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="KPIX+KPYX.us">
-    <title>Hot Bench</title>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="KPIX+KPYX.us">
-    <title>Hot Bench</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="KPIX+KPYX.us">
-    <title>Judge Judy</title>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="KPIX+KPYX.us">
-    <title>Judge Judy</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="KPIX+KPYX.us">
-    <title>The Perfect Line</title>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="KPIX+KPYX.us">
-    <title>The Perfect Line</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="KPIX+KPYX.us">
-    <title>Flip Side</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="KPIX+KPYX.us">
-    <title>Flip Side</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="KPIX+KPYX.us">
-    <title>America's Funniest Home Videos  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="KPIX+KPYX.us">
-    <title>America's Funniest Home Videos  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="KPIX+KPYX.us">
-    <title>Family Feud</title>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="KPIX+KPYX.us">
-    <title>Family Feud</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="KPIX+KPYX.us">
-    <title>The Big Bang Theory</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="KPIX+KPYX.us">
-    <title>Young Sheldon</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="KPIX+KPYX.us">
-    <title>CBS News Bay Area Prime Edition 8pm  ᴺᵉʷ</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="KPIX+KPYX.us">
     <title>CBS News Bay Area Prime Edition 9pm  ᴺᵉʷ</title>
@@ -19691,24 +18120,6 @@
   <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="KPIX+KPYX.us">
     <title>FBI: Most Wanted</title>
   </programme>
-  <programme start="20261224190000 +0000" stop="20261224220000 +0000" channel="NFLNetwork.us">
-    <title>NFL Football : Chicago Bears at Buffalo Bills</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="NFLNetwork.us">
-    <title>NFL Fantasy Live  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="NFLNetwork.us">
-    <title>NFL Gameday Kickoff</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="NFLNetwork.us">
-    <title>NFL's Greatest Games : 2025 AFC Divisional: Bills vs. Broncos</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225040000 +0000" channel="NFLNetwork.us">
-    <title>NFL Football : 2025 NFC Wild Card: Green Bay Packers vs. Chicago Bears</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="NFLNetwork.us">
-    <title>NFL's Greatest Games : 2025: Los Angeles Rams at Seattle Seahawks</title>
-  </programme>
   <programme start="20261225043000 +0000" stop="20261225053000 +0000" channel="NFLNetwork.us">
     <title>NFL GameDay Final  ᴸᶦᵛᵉ</title>
   </programme>
@@ -19825,18 +18236,6 @@
   </programme>
   <programme start="20261228053000 +0000" stop="20261228063000 +0000" channel="NFLNetwork.us">
     <title>NFL GameDay Final</title>
-  </programme>
-  <programme start="20261224193000 +0000" stop="20261224230000 +0000" channel="ESPN.us">
-    <title>College Football : Isleta New Mexico Bowl: Wyoming vs. Tulane ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="ESPN.us">
-    <title>SportsCenter  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225033000 +0000" channel="ESPN.us">
-    <title>College Football : Sheraton Hawai'i Bowl: San Diego State vs. UNLV ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225043000 +0000" channel="ESPN.us">
-    <title>SportsCenter  ᴸᶦᵛᵉ</title>
   </programme>
   <programme start="20261225043000 +0000" stop="20261225053000 +0000" channel="ESPN.us">
     <title>SportsCenter  ᴸᶦᵛᵉ</title>
@@ -19999,27 +18398,6 @@
   </programme>
   <programme start="20261228043000 +0000" stop="20261228060000 +0000" channel="ESPN.us">
     <title>SportsCenter With Scott Van Pelt  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="ESPN2.us">
-    <title>NBA Today : Christmas Special ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="ESPN2.us">
-    <title>NBA Today : Christmas Special ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="ESPN2.us">
-    <title>Can You Hide... Shaq?  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="ESPN2.us">
-    <title>Can You Hide... Shaq?</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="ESPN2.us">
-    <title>Can You Hide... Shaq?  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="ESPN2.us">
-    <title>Can You Hide... Shaq?  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225033000 +0000" channel="ESPN2.us">
-    <title>Portrait of an Artist: Stephen Curry</title>
   </programme>
   <programme start="20261225033000 +0000" stop="20261225053000 +0000" channel="ESPN2.us">
     <title>30 for 30</title>
@@ -20206,33 +18584,6 @@
   </programme>
   <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="ESPN2.us">
     <title>SportsCenter Special</title>
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="ESPNEWS.us">
-    <title>First Take  ᴺᵉʷ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="ESPNEWS.us">
-    <title>SC Featured : The Speech</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="ESPNEWS.us">
-    <title>The Last Dance : Episode 1</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="ESPNEWS.us">
-    <title>The Last Dance : Episode 2</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="ESPNEWS.us">
-    <title>The Last Dance : Episode 3</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="ESPNEWS.us">
-    <title>The Last Dance : Episode 4</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="ESPNEWS.us">
-    <title>The Last Dance : Episode 5</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="ESPNEWS.us">
-    <title>The Last Dance : Episode 6</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="ESPNEWS.us">
-    <title>The Last Dance : Episode 7</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="ESPNEWS.us">
     <title>The Last Dance : Episode 8</title>
@@ -20459,21 +18810,6 @@
   <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="ESPNEWS.us">
     <title>Donk Toss Bikini Island Challenge</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="ESPNU.us">
-    <title>ESPN Films</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261225000000 +0000" channel="ESPNU.us">
-    <title>30 for 30</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="ESPNU.us">
-    <title>30 for 30</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225040000 +0000" channel="ESPNU.us">
-    <title>30 for 30</title>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="ESPNU.us">
-    <title>SEC Storied</title>
-  </programme>
   <programme start="20261225050000 +0000" stop="20261225080000 +0000" channel="ESPNU.us">
     <title>College Football : Lockheed Martin Armed Forces Bowl: Texas-San Antonio vs. Air Force</title>
   </programme>
@@ -20596,27 +18932,6 @@
   </programme>
   <programme start="20261228050000 +0000" stop="20261228080000 +0000" channel="ESPNU.us">
     <title>College Football : 68 Ventures Bowl: Marshall vs. Central Michigan</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="beINSportsEnEspanol.us">
-    <title>Fútbol Ligue 1 : Olympique de Marsella vs. Le Havre AC</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="beINSportsEnEspanol.us">
-    <title>The Xtra</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="beINSportsEnEspanol.us">
-    <title>Pro Footvolley Tour</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="beINSportsEnEspanol.us">
-    <title>Baloncesto FIBA 3x3 : AmeriCup, semifinal femenina 1: Canadá vs. Colombia</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="beINSportsEnEspanol.us">
-    <title>Baloncesto FIBA 3x3 : AmeriCup, semifinal femenina 2: Estados Unidos vs. Cuba</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="beINSportsEnEspanol.us">
-    <title>Fútbol Turco Superliga : Besiktas vs. Çorum FK</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="beINSportsEnEspanol.us">
-    <title>The Xtra</title>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="beINSportsEnEspanol.us">
     <title>Fútbol Ligue 1 : Angers SCO vs. RC Lens</title>
@@ -20824,15 +19139,6 @@
   </programme>
   <programme start="20261228040100 +0000" stop="20261228060000 +0000" channel="beINSportsEnEspanol.us">
     <title>Fútbol CONMEBOL Copa Libertadores : Palmeiras vs. Estudiantes (LP)</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224230000 +0000" channel="NBCSportsBayArea.us">
-    <title>High School Football : CIF Open Division Championship: De La Salle vs. St. John Bosco</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225020000 +0000" channel="NBCSportsBayArea.us">
-    <title>High School Football : CIF Division 2-AA Championship: Archbishop Riordan vs. Downey</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225050000 +0000" channel="NBCSportsBayArea.us">
-    <title>High School Football : CIF Division 1-AA Championship: Junipero Serra (San Mateo) vs. Cathedral Catholic</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="NBCSportsBayArea.us">
     <title>49ers Press Conference Live</title>
@@ -21122,12 +19428,6 @@
   <programme start="20261228053000 +0000" stop="20261228063000 +0000" channel="NBCSportsBayArea.us">
     <title>49ers Postgame Live</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="NBCSportsCaliforniaPlus.us">
-    <title>SIGN OFF</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="NBCSportsCaliforniaPlus.us">
-    <title>SIGN OFF</title>
-  </programme>
   <programme start="20261224220000 +0000" stop="20261225060000 +0000" channel="NBCSportsCaliforniaPlus.us">
     <title>SIGN OFF</title>
   </programme>
@@ -21238,18 +19538,6 @@
   </programme>
   <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="NBCSportsCaliforniaPlus.us">
     <title>SIGN OFF</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="NBCSportsCalifornia.us">
-    <title>NHL Hockey : Florida Panthers at San Jose Sharks</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261225000000 +0000" channel="NBCSportsCalifornia.us">
-    <title>NHL Hockey : Los Angeles Kings at San Jose Sharks</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="NBCSportsCalifornia.us">
-    <title>NHL Hockey : San Jose Sharks at Nashville Predators</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225040000 +0000" channel="NBCSportsCalifornia.us">
-    <title>NHL Hockey : San Jose Sharks at Montreal Canadiens</title>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="NBCSportsCalifornia.us">
     <title>NHL Hockey : San Jose Sharks at Ottawa Senators</title>
@@ -21497,18 +19785,6 @@
   <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="NBCSportsCalifornia.us">
     <title>Major League Table Tennis</title>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="SkySportsMainEvent.uk">
-    <title>Sky Sports News  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="SkySportsMainEvent.uk">
-    <title>Sky Sports News</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="SkySportsMainEvent.uk">
-    <title>Sky Sports News</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="SkySportsMainEvent.uk">
-    <title>Sky Sports News</title>
-  </programme>
   <programme start="20261225000000 +0000" stop="20261225051500 +0000" channel="SkySportsMainEvent.uk">
     <title>NFL Football : Houston Texans at Philadelphia Eagles ᴸᶦᵛᵉ</title>
   </programme>
@@ -21654,18 +19930,6 @@
     <title>NFL Football : Baltimore Ravens at Pittsburgh Steelers</title>
   </programme>
   <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="SkySportsMainEvent.uk">
-    <title>Sky Sports News</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="SkySportsMainEventUHD.uk">
-    <title>Sky Sports News  ᴸᶦᵛᵉ</title>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="SkySportsMainEventUHD.uk">
-    <title>Sky Sports News</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="SkySportsMainEventUHD.uk">
-    <title>Sky Sports News</title>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="SkySportsMainEventUHD.uk">
     <title>Sky Sports News</title>
   </programme>
   <programme start="20261225000000 +0000" stop="20261225051500 +0000" channel="SkySportsMainEventUHD.uk">
